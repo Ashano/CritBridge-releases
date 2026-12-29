@@ -8,5 +8,15 @@
     "signature" : "kXaR0WwVSP0sT1DpGvEqRIlxoNYVUP8fVfJTsdSCqJECwSD7xT3uV5\/zLHqZ+mbBjXMWbjbWEcWysYEfiF1RAA==",
     "url" : "https:\/\/github.com\/Ashano\/CritBridge-releases\/releases\/download\/v0.1.0\/CritBridge-0.1.0.dmg",
     "version" : "0.1.0"
+  },
+  {
+    "build" : "120",
+    "channel" : "beta",
+    "date" : "2026-12-29T02:15:35Z",
+    "length" : 3128393,
+    "minimumSystemVersion" : "27.0",
+    "signature" : "LDiINHevFG35Jbbb6bpXssrXa9p+PBmONvGFhYfH\/dc4QVBd2p3GVeOa4nXmreFBhpn3PW06YyGzjkMx7fI+Cw==",
+    "url" : "https:\/\/github.com\/Ashano\/CritBridge-releases\/releases\/download\/v0.1.1\/CritBridge-0.1.1.dmg",
+    "version" : "0.1.1"
   }
 ]

@@ -3,6 +3,15 @@
   <channel>
     <title>CritBridge</title>
     <item>
+      <title>CritBridge 0.1.1 (beta)</title>
+      <pubDate>Tue, 29 Dec 2026 02:15:35 +0000</pubDate>
+      <sparkle:version>120</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/Ashano/CritBridge-releases/releases/download/v0.1.1/CritBridge-0.1.1.dmg" length="3128393" type="application/octet-stream" sparkle:edSignature="LDiINHevFG35Jbbb6bpXssrXa9p+PBmONvGFhYfH/dc4QVBd2p3GVeOa4nXmreFBhpn3PW06YyGzjkMx7fI+Cw=="/>
+    </item>
+    <item>
       <title>CritBridge 0.1.0 (beta)</title>
       <pubDate>Tue, 29 Dec 2026 00:54:47 +0000</pubDate>
       <sparkle:version>118</sparkle:version>
