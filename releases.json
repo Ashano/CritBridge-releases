@@ -1,0 +1,12 @@
+[
+  {
+    "build" : "118",
+    "channel" : "beta",
+    "date" : "2026-12-29T00:54:47Z",
+    "length" : 3128382,
+    "minimumSystemVersion" : "27.0",
+    "signature" : "kXaR0WwVSP0sT1DpGvEqRIlxoNYVUP8fVfJTsdSCqJECwSD7xT3uV5\/zLHqZ+mbBjXMWbjbWEcWysYEfiF1RAA==",
+    "url" : "https:\/\/github.com\/Ashano\/CritBridge-releases\/releases\/download\/v0.1.0\/CritBridge-0.1.0.dmg",
+    "version" : "0.1.0"
+  }
+]

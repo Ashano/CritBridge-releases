@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CritBridge</title>
+    <item>
+      <title>CritBridge 0.1.0 (beta)</title>
+      <pubDate>Tue, 29 Dec 2026 00:54:47 +0000</pubDate>
+      <sparkle:version>118</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/Ashano/CritBridge-releases/releases/download/v0.1.0/CritBridge-0.1.0.dmg" length="3128382" type="application/octet-stream" sparkle:edSignature="kXaR0WwVSP0sT1DpGvEqRIlxoNYVUP8fVfJTsdSCqJECwSD7xT3uV5/zLHqZ+mbBjXMWbjbWEcWysYEfiF1RAA=="/>
+    </item>
+  </channel>
+</rss>
